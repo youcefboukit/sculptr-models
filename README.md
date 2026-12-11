@@ -1,4 +1,4 @@
-# sculptr-models
+# sculptplus-refcanvas-models
 
 AI models that Sculpt+ and RefCanvas fetch when the user asks for them. They aren't built into the apps.
 
